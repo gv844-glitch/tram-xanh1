@@ -1,0 +1,6 @@
+{
+  "name": "Trạm Xanh",
+  "description": "Tạp chí điện tử về sống khỏe, bảo vệ môi trường, thói quen bền vững và trợ lý AI Trạm Xanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
